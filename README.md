@@ -7,9 +7,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Application+Developer;Building+AI-Powered+Applications;React+%7C+FastAPI+%7C+Node.js" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=shreyanshdev51&style=flat-square&color=blue" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=shreyanshdev51&style=flat-square&color=blue" />
 
 </div>
 
@@ -130,11 +128,9 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shreyanshdev51&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shreyanshdev51&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyanshdev51&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="80%" src="https://streak-stats.demolab.com?user=shreyanshdev51&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyanshdev51&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 
 </div>
 
